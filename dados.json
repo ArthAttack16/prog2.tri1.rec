@@ -1,0 +1,22 @@
+[
+  {
+    "nome": "Daniel",
+    "confirmado": false,
+    "acompanhantes": 0
+  },
+  {
+    "nome": "Arthur",
+    "confirmado": false,
+    "acompanhantes": 0
+  },
+  {
+    "nome": "Adrian",
+    "confirmado": false,
+    "acompanhantes": 0
+  },
+  {
+    "nome": "Fulano",
+    "confirmado": false,
+    "acompanhantes": 0
+  }
+]

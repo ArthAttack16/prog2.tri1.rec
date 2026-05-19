@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Evento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Confirmação de Presença</h1>
+
+    <input type="text" id="busca" placeholder="Pesquisar nome">
+
+    <div id="resultados"></div>
+
+    <div id="formulario">
+        <h2 id="nomeSelecionado"></h2>
+
+        <label>
+            Participará?
+            <input type="checkbox" id="confirmado">
+        </label>
+
+        <label>
+            Acompanhantes:
+            <input type="number" id="acompanhantes" min="0">
+        </label>
+
+        <button onclick="salvar()">Salvar</button>
+    </div>
+
+    <div id="estatisticas"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
