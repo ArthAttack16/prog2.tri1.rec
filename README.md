@@ -1,4 +1,4 @@
-# Sistema Web de Confirmação de Participação em Evento
+# Sistema web de confirmação de participação em evento
 
 ## Descrição do sistema
 
